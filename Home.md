@@ -4,4 +4,4 @@ Welcome to the R4H wiki!
 1. [Data Flow] (https://github.com/Mellanox/r4h/wiki/Data-Write-Flow)
 1. Installation
 1. Using R4H
-1. Release notes
+1. [Change Log] (https://github.com/Mellanox/r4h/blob/master/journal.txt)
