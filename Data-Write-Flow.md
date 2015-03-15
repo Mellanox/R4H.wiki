@@ -7,7 +7,7 @@ Application writes data bytes to a DFS output stream of a pre-created file using
 
 
 #### **Vanilla: HDFS over TCP diagram**
-![alt text](https://github.com/Mellanox/r4h/blob/master/doc/images/HDFS_DATA_WRITE_FLOW.GIF "HDFS Write Flow")
+![alt text](https://github.com/Mellanox/r4h/blob/master/doc/images/HDFS_DATA_WRITE_FLOW.PNG "HDFS Write Flow")
 
 #### **R4H: HDFS over RDMA diagram**
-![alt text](https://github.com/Mellanox/r4h/blob/master/doc/images/R4H_DATA_WRITE_FLOW.GIF "R4H Write Flow")
+![alt text](https://github.com/Mellanox/r4h/blob/master/doc/images/R4H_DATA_WRITE_FLOW.PNG "R4H Write Flow")
